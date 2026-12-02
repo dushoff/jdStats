@@ -62,6 +62,13 @@ Sources += $(wildcard *.clarpix.tsv)
 
 ######################################################################
 
+## Link functions
+
+## logistic.Rout: logistic.R
+## log.Rout: log.R
+
+######################################################################
+
 ## Mammal tail example inspired by Ian Dworkin
 ## Moving a copy to jdStats for now? 2026 Oct 16 (Fri)
 
