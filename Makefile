@@ -13,6 +13,9 @@ vim_session:
 
 Sources += $(wildcard *.md)
 
+## Drafting for U of T people 🙂 2026 Dec 16 (Wed)
+## statsThoughts.md
+
 ######################################################################
 
 autopipeR = defined
