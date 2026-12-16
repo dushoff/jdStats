@@ -15,6 +15,7 @@ Sources += $(wildcard *.md)
 
 ## Drafting for U of T people 🙂 2026 Dec 16 (Wed)
 ## statsThoughts.md
+https://github.com/dushoff/jdStats/blob/main/statsThoughts.md
 
 ######################################################################
 
