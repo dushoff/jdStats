@@ -5,6 +5,8 @@ __Assume the null hypothesis is always false!__ If you don't falsify it, it mean
 
 __Avoid P values when possible:__ confidence intervals usually provide better information
 
+__Keep a statistical journal.__ Before you look at your data, write down your question, the main model you plan to fit, and the comparisons you care about. Then record everything you look at and every decision you make: exclusions, variable definitions, scales, model terms, comparisons. Note which decisions you made after looking at the data, and which ones could change your conclusion. Changing your plan is fine, as long as you say so. The main point is to keep _yourself_ honest, and to keep track of which results are confirmatory and which are exploratory (both are valuable; the problem is mixing them up). It doesn't need to be tidy. For why this matters, see [Simmons, Nelson and Simonsohn 2011, “False-positive psychology”](https://doi.org/10.1177/0956797611417632), which used ordinary-looking analysis choices to “show” that listening to “When I'm Sixty-Four” made people younger; it's short and fun to read. [Gelman and Loken 2014, “The statistical crisis in science”](https://sites.stat.columbia.edu/gelman/research/published/ForkingPaths.pdf) (_American Scientist_) makes the subtler point that you can get into trouble even without deliberately fishing for results: decisions that _would have_ been different with different data (a “garden of forking paths”) cause problems too.
+
 __Use a simple frequentist approach for straightforward questions.__ This means that you should pick an error threshold (α=0.05 is the common one) and use methods that get a wrong answer that often or less.
 
 * Bedrock frequentism means that under the _counterfactual hypothesis_ that the null is really true, you should conclude you haven't seen anything clear 1-α (typically 95%) of the time
@@ -12,7 +14,7 @@ __Use a simple frequentist approach for straightforward questions.__ This means 
 
 These criteria evaluate statistical methods that are based on assumptions about the data -- not reality.
 
-__Almost all tests are in the big linear model family__. See [Lindeløv, “Common statistical tests are linear models”](https://lindeloev.github.io/tests-as-linear/) -- this is an overview aimed at _teachers_, but still very readable. 
+__Most familiar tests are in the big linear model family__. See [Lindeløv, “Common statistical tests are linear models”](https://lindeloev.github.io/tests-as-linear/) -- this is an overview aimed at _teachers_, but still very readable. 
 
 * Anova, ancova, regression and classic t-tests are just linear models. So are many classic non-parametric tests.
 * When the response variable is not continuous, we use _generalized_ linear models (the common ones are logistic regression for true/false and Poisson regression for counts)
@@ -31,3 +33,5 @@ More advanced things I like include:
 
 * [Gelman, Hill and Vehtari, _Regression and Other Stories_](https://avehtari.github.io/ROS-Examples/) (free PDF) is close to my thinking about estimation and assumptions, but I think more Bayesian than it needs to be.
 * [Harrell's _Regression Modeling Strategies_ notes](https://hbiostat.org/rmsc/).
+
+_Disclaimer: co-written with Claude code_
