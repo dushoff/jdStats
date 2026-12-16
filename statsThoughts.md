@@ -31,7 +31,7 @@ __Don't drop predictors because they don't look important.__ Removing terms beca
 
 More advanced things I like include: 
 
-* [Gelman, Hill and Vehtari, _Regression and Other Stories_](https://avehtari.github.io/ROS-Examples/) (free PDF) is close to my thinking about estimation and assumptions, but I think more Bayesian than it needs to be.
+* [Gelman, Hill and Vehtari, _Regression and Other Stories_](https://avehtari.github.io/ROS-Examples/) is close to my thinking about estimation and assumptions, but I think more Bayesian than is ideal for beginners.
 * [Harrell's _Regression Modeling Strategies_ notes](https://hbiostat.org/rmsc/).
 
-_Disclaimer: co-written with Claude code_
+_Disclaimer: written with assistance from Claude code_
